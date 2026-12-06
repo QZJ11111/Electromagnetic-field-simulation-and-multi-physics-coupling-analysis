@@ -1,0 +1,2 @@
+# Electromagnetic-field-simulation-and-multi-physics-coupling-analysis
+This project summarizes all electromagnetic simulation practices across multi-scale scenarios: chip-level, microcircuit-level, antenna-level, FMCW and wide-area field electromagnetic analysis. Simulations are implemented based on professional platforms including CST, FEKO, HFSS and ADS, forming a complete systematic review of multi-scale model
