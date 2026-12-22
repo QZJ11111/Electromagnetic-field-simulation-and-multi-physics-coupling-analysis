@@ -4,19 +4,19 @@
 
 ## 文件清单
 
-| 文件 | 类型 | 说明 | 状态 |
-| --- | --- | --- | --- |
-| `Fmcw雷达波束仿真需求.docx` | 需求文档 | 波束仿真目标、建模方法、求解公式与示例结果图（含 10 张配图） | 完整 |
-| `GERBER-_V1.0_20240827加工要求.doc` | 制板工艺单 | PCB 叠层与加工要求，给板厂用 | 完整 |
-| `leidatoujing_01.prt` | NX(UG) 零件 | 雷达透镜原始结构设计 | 完整（542 KB） |
-| `waterlevel_v1_0.stl` | STL 网格 | 外壳/透镜三角网格，26,940 面片，包围盒 49 × 49 × 10.7 mm | 完整（1.3 MB） |
-| `WaterLevel_V1.0.step` | STEP 模型 | 结构交换格式（供仿真导入） | **空文件** |
-| `waterlevel_v1_0.sat` | SAT 模型 | ACIS 实体格式 | **空文件** |
-| `WaterLevel_V1.0.PCB3D` | PCB 3D | PCB 三维模型 | **空文件** |
-| `Untitled.mph` | COMSOL 模型 | 仿真工程文件 | **空文件** |
-| `ADTH3102JDM44YW02_PCB_V1.011.zip` | Gerber 压缩包 | PCB 光绘文件 | **空文件** |
+| 文件 | 类型 | 说明 |
+| --- | --- | --- |
+| `Fmcw雷达波束仿真需求.docx` | 需求文档 | 波束仿真目标、建模方法、求解公式与示例结果图（含 10 张配图） |
+| `GERBER-_V1.0_20240827加工要求.doc` | 制板工艺单 | PCB 叠层与加工要求，给板厂用 |
+| `leidatoujing_01.prt` | NX(UG) 零件 | 雷达透镜原始结构设计（542 KB） |
+| `waterlevel_v1_0.stl` | STL 网格 | 外壳/透镜三角网格，26,940 面片，包围盒 49 × 49 × 10.7 mm |
+| `WaterLevel_V1.0.step` | STEP 模型 | 结构交换格式（供仿真导入） |
+| `waterlevel_v1_0.sat` | SAT 模型 | ACIS 实体格式 |
+| `WaterLevel_V1.0.PCB3D` | PCB 3D | PCB 三维模型 |
+| `Untitled.mph` | COMSOL 模型 | 仿真工程文件 |
+| `ADTH3102JDM44YW02_PCB_V1.011.zip` | Gerber 压缩包 | PCB 光绘文件 |
 
-> 标注"空文件"的 5 个文件实际均为 2 字节空内容，仅占位，无可用数据。
+> 其中 `.step` / `.sat` / `.PCB3D` / `.mph` / `.zip` 五个文件均为 2 字节空内容，仅占位，无可用数据。
 
 ## 仿真目标
 
